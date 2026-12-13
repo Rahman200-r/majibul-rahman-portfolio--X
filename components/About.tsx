@@ -2,18 +2,12 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { PERSONAL_DATA } from '../constants';
-import { User, Mail, Phone, Calendar, MapPin } from 'lucide-react';
+import { User, GraduationCap } from 'lucide-react';
 
 const About: React.FC = () => {
   const infoItems = [
     { icon: <User className="text-indigo-500" />, label: 'Full Name', value: PERSONAL_DATA.name },
-    { icon: <Calendar className="text-indigo-500" />, label: 'Age', value: PERSONAL_DATA.age },
-    { icon: <Calendar className="text-indigo-500" />, label: 'Birth Date', value: PERSONAL_DATA.dob },
-    { icon: <Mail className="text-indigo-500" />, label: 'Email', value: PERSONAL_DATA.email },
-    {/*
-    { icon: <Phone className="text-indigo-500" />, label: 'Phone', value: PERSONAL_DATA.mobile },
-    { icon: <MapPin className="text-indigo-500" />, label: 'Location', value: 'Bangalore, India' },
-    */}
+    { icon: <GraduationCap className="text-indigo-500" />, label: 'Qualification', value: 'Diploma in Computer Science and Engineering' },
   ];
 
   return (
@@ -43,7 +37,7 @@ const About: React.FC = () => {
                 {/* Inner Container for Border/Padding effect */}
                 <div className="w-full h-full rounded-full bg-gray-950 p-1.5 overflow-hidden">
                   <img 
-                    src="/profile.jpeg" 
+                    src="./profile.jpeg" 
                     alt="Profile" 
                     className="w-full h-full object-cover object-top rounded-full"
 
@@ -67,12 +61,12 @@ const About: React.FC = () => {
             transition={{ duration: 0.8 }}
           >
             <h2 className="text-sm font-bold text-indigo-500 uppercase tracking-widest mb-4">About Me</h2>
-            <h3 className="text-4xl font-bold mb-8">Crafting digital experiences with precision and passion.</h3>
+            <h3 className="text-4xl font-bold mb-8">Learning, building and growing as a developer.</h3>
             
             <p className="text-gray-400 mb-10 text-lg leading-relaxed">
-              Hello, I'm {PERSONAL_DATA.name}. At {PERSONAL_DATA.age}, I am dedicated to mastering the art of web development. 
-              My journey is fueled by a curiosity for how things work under the hood and a drive to create interfaces that are 
-              both functional and visually stunning.
+              Hi, I'm {PERSONAL_DATA.name}, a Diploma CSE graduate with an interest in web development.
+              I enjoy building websites, learning new technologies, and improving my coding skills through practical projects.
+              My goal is to build simple, useful, and user-friendly websites while growing as a software developer.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-y-6 gap-x-12">

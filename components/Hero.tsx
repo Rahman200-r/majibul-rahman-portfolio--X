@@ -2,7 +2,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { PERSONAL_DATA } from '../constants';
-import { ArrowRight, ChevronDown } from 'lucide-react';
+import { ChevronDown, FileText } from 'lucide-react';
 
 const Hero: React.FC = () => {
   return (
@@ -17,8 +17,8 @@ const Hero: React.FC = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
         >
-          <span className="inline-block px-4 py-1.5 rounded-full bg-indigo-500/10 text-indigo-400 text-xs font-bold uppercase tracking-wider mb-6 border border-indigo-500/20">
-            Available for opportunities
+          <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-500/10 text-emerald-400 text-xs font-bold uppercase tracking-wider mb-6 border border-emerald-500/20">
+            <span aria-hidden="true" className="w-2 h-2 rounded-full bg-emerald-400" /> Available for Work
           </span>
           <h1 className="text-5xl md:text-8xl font-extrabold mb-6 tracking-tight leading-tight">
             I'm <span className="text-gradient">{PERSONAL_DATA.name}</span>
@@ -29,21 +29,20 @@ const Hero: React.FC = () => {
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <motion.a
-              href="#contact"
+              href="#resume"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="group px-8 py-4 bg-white text-gray-900 rounded-full font-bold flex items-center gap-2 hover:bg-gray-100 transition-all shadow-xl"
+              className="group px-8 py-4 bg-indigo-600 text-white rounded-full font-bold flex items-center gap-2 hover:bg-indigo-500 transition-all shadow-xl"
             >
-              Get in touch
-              <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+              <FileText className="w-5 h-5" /> View Resume
             </motion.a>
             <motion.a
-              href="#education"
+              href="#contact"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               className="px-8 py-4 bg-gray-900 text-white rounded-full font-bold border border-white/10 hover:bg-gray-800 transition-all"
             >
-              View Education
+              Contact Me
             </motion.a>
           </div>
         </motion.div>
