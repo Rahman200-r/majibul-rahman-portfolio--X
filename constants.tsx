@@ -9,34 +9,34 @@ import {
   Cpu, 
   MessageSquare, 
   Lightbulb,
-  Github,
-  Mail,
-  Phone,
-  Calendar
+  Github
 } from 'lucide-react';
 
 export const PERSONAL_DATA = {
   name: "Majibul Rahman",
-  age: "17 years old",
-  dob: "November 3, 2008",
   email: "majibulrahman200@gmail.com",
-  mobile: "9980215407",
-  shortIntro: "Aspiring developer passionate about building modern web applications and solving complex problems with code."
+  github: "https://github.com/Rahman200-r",
+  shortIntro: "Diploma in Computer Science and Engineering (2026) | Aspiring web developer interested in building responsive and useful web applications."
 };
 
 export const HARD_SKILLS = [
-  { name: "HTML", icon: <Layers className="w-6 h-6" />, level: 90 },
-  { name: "CSS", icon: <FileCode className="w-6 h-6" />, level: 85 },
-  { name: "Java", icon: <Cpu className="w-6 h-6" />, level: 75 },
-  { name: "Python", icon: <Terminal className="w-6 h-6" />, level: 80 },
-  { name: "DBMS", icon: <Database className="w-6 h-6" />, level: 70 },
+  { name: "HTML", icon: <Layers className="w-6 h-6" /> },
+  { name: "CSS", icon: <FileCode className="w-6 h-6" /> },
+  { name: "Java", icon: <Cpu className="w-6 h-6" /> },
+  { name: "Python", icon: <Terminal className="w-6 h-6" /> },
+  { name: "JavaScript", icon: <Code2 className="w-6 h-6" /> },
+  { name: "React", icon: <Code2 className="w-6 h-6" /> },
+  { name: "TypeScript", icon: <FileCode className="w-6 h-6" /> },
+  { name: "VS Code", icon: <Terminal className="w-6 h-6" /> },
+  { name: "GitHub", icon: <Github className="w-6 h-6" /> },
+  { name: "DBMS", icon: <Database className="w-6 h-6" /> },
 ];
 
 export const SOFT_SKILLS = [
   {
     name: "Communication Skills",
     icon: <MessageSquare className="w-6 h-6" />,
-    details: ["Fluent in English", "Clear and concise written communication"]
+    details: ["English communication", "Clear and concise written communication"]
   },
   {
     name: "Problem Solving",
@@ -45,18 +45,8 @@ export const SOFT_SKILLS = [
   }
 ];
 
-export const TENTH_GRADES = [
-  { subject: "Mathematics", score: 73 },
-  { subject: "English", score: 86 },
-  { subject: "Science", score: 95 },
-  { subject: "Social Studies", score: 89 },
-  { subject: "Hindi", score: 95 },
-];
-
-export const SEMESTER_GRADES = [
-  { semester: "Semester 1", cgpa: "5.5" },
-  { semester: "Semester 2", cgpa: "7.5" },
-  { semester: "Semester 3", cgpa: "6.0" },
-  { semester: "Semester 4", cgpa: "5.8" },
-  { semester: "Semester 5", cgpa: "NA" },
+export const PROJECTS = [
+  { name: "Portfolio-X", description: "Responsive personal portfolio with React components and animations.", stack: ["React", "TypeScript", "Vite"], url: "https://github.com/Rahman200-r/majibul-rahman-portfolio--X" },
+  { name: "HTML/CSS Portfolio", description: "A personal portfolio showcasing education and skills.", stack: ["HTML", "CSS"], url: "https://github.com/Rahman200-r/portfolio" },
+  { name: "JavaScript Practice", description: "Practice programs covering loops, conditions and JavaScript fundamentals.", stack: ["JavaScript"], url: "https://github.com/Rahman200-r/javascript" },
 ];

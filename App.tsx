@@ -5,7 +5,9 @@ import Hero from './components/Hero';
 import About from './components/About';
 import Skills from './components/Skills';
 import Education from './components/Education';
+import Projects from './components/Projects';
 import Contact from './components/Contact';
+import Resume from './components/Resume';
 import Footer from './components/Footer';
 
 const App: React.FC = () => {
@@ -22,6 +24,8 @@ const App: React.FC = () => {
         <About />
         <Skills />
         <Education />
+        <Projects />
+        <Resume />
         <Contact />
       </main>
       <Footer />

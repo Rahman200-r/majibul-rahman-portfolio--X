@@ -1,20 +1,36 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Majibul Rahman — Portfolio-X
 
-# Run and deploy your AI Studio app
+A responsive personal portfolio built with React, TypeScript, Vite, Tailwind CSS and Framer Motion.
 
-This contains everything you need to run your app locally.
+## Run locally
 
-View your app in AI Studio: https://ai.studio/apps/temp/1
+Use Node.js 22 (22.12 or newer) and npm.
 
-## Run Locally
+```bash
+npm ci
+npm run dev
+```
 
-**Prerequisites:**  Node.js
+Open the URL printed in the terminal (usually http://localhost:3000).
 
+```bash
+npm run build
+npm run preview
+```
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+The generated `dist/` directory can be deployed to a static host. The Vite base is relative so assets also work under a repository subpath.
+
+## Contact and privacy
+
+The contact section offers a direct email link and GitHub link. There is no contact form, backend, automatic delivery or message storage. The original portfolio contact email is retained in `constants.tsx`; confirm that you want it public before deploying. Personal age, birth date, phone number and detailed grades have been removed from this version. Old Git commits are not changed. LinkedIn and Twitter buttons were removed because URLs were not provided.
+
+## Styling
+
+`index.css` contains locally generated Tailwind CSS (v4), so the website does not depend on the Tailwind browser CDN. If you change utility classes, regenerate CSS with Tailwind CLI: `npx @tailwindcss/cli@4 -i ./tailwind.input.css -o ./index.css --minify`. The original React/Framer Motion dependencies remain in package.json.
+
+## Verification
+
+See TEST-REPORT.md for the verification performed in the editing environment. The offline HTML preview uses compatibility libraries and is not the original production build.
+
+## Resume navigation
+The View Resume links open an on-page resume summary, including on mobile. No PDF has been supplied; the site does not offer a PDF download. The summary is derived from the existing portfolio content.
