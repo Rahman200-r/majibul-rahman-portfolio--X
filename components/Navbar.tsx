@@ -1,7 +1,7 @@
 
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Menu, X } from 'lucide-react';
+import { Menu, X, FileText } from 'lucide-react';
 
 const Navbar: React.FC = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -20,6 +20,7 @@ const Navbar: React.FC = () => {
     { name: 'About', href: '#about' },
     { name: 'Skills', href: '#skills' },
     { name: 'Education', href: '#education' },
+    { name: 'Projects', href: '#projects' },
     { name: 'Contact', href: '#contact' },
   ];
 
@@ -37,7 +38,7 @@ const Navbar: React.FC = () => {
           animate={{ opacity: 1, x: 0 }}
           className="text-2xl font-bold tracking-tight text-white"
         >
-          MR<span className="text-indigo-500">.</span>
+          MR
         </motion.div>
 
         {/* Desktop Menu */}
@@ -55,18 +56,19 @@ const Navbar: React.FC = () => {
             </motion.a>
           ))}
           <motion.a
-            href="#contact"
+            href="#resume"
             initial={{ opacity: 0, scale: 0.9 }}
             animate={{ opacity: 1, scale: 1 }}
-            className="px-5 py-2 rounded-full bg-indigo-600 text-white text-sm font-semibold hover:bg-indigo-500 transition-all"
+            className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-indigo-600 text-white text-sm font-semibold hover:bg-indigo-500 transition-all"
           >
-            Hire Me
+            <FileText className="w-4 h-4" /> View Resume
           </motion.a>
         </div>
 
         {/* Mobile Toggle */}
         <div className="md:hidden">
           <button 
+            type="button" aria-label="Toggle navigation" aria-expanded={isMobileMenuOpen}
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             className="text-white p-2"
           >
@@ -95,6 +97,7 @@ const Navbar: React.FC = () => {
                   {link.name}
                 </a>
               ))}
+              <a href="#resume" onClick={() => setIsMobileMenuOpen(false)} className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-indigo-600 text-white font-semibold"><FileText className="w-4 h-4" /> View Resume</a>
             </div>
           </motion.div>
         )}

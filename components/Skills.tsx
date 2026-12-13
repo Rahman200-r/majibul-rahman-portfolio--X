@@ -32,7 +32,7 @@ const Skills: React.FC = () => {
           <div>
             <h4 className="text-xl font-bold mb-8 flex items-center gap-2 text-white">
               <span className="w-8 h-8 rounded-lg bg-indigo-500/20 flex items-center justify-center text-indigo-500 text-sm">01</span>
-              Technical Proficiency
+              Technical Skills & Tools
             </h4>
             <div className="space-y-6">
               {HARD_SKILLS.map((skill, idx) => (
@@ -43,21 +43,11 @@ const Skills: React.FC = () => {
                   viewport={{ once: true }}
                   transition={{ delay: idx * 0.1 }}
                 >
-                  <div className="flex justify-between mb-2">
+                  <div className="flex justify-between p-3 rounded-xl bg-white/5">
                     <span className="font-semibold text-gray-300 flex items-center gap-3">
                       {skill.icon}
                       {skill.name}
                     </span>
-                    <span className="text-gray-500 font-mono text-sm">{skill.level}%</span>
-                  </div>
-                  <div className="h-1.5 w-full bg-gray-800 rounded-full overflow-hidden">
-                    <motion.div
-                      initial={{ width: 0 }}
-                      whileInView={{ width: `${skill.level}%` }}
-                      viewport={{ once: true }}
-                      transition={{ duration: 1, delay: 0.2 }}
-                      className="h-full bg-gradient-to-r from-indigo-600 to-emerald-500 rounded-full"
-                    />
                   </div>
                 </motion.div>
               ))}
