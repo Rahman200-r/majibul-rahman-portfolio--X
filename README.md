@@ -74,13 +74,19 @@ majibul-rahman-portfolio--X/
 │   ├── Resume.tsx
 │   └── Skills.tsx
 ├── public/
+│   └── profile.jpeg
+├── .gitignore
 ├── App.tsx
 ├── constants.tsx
 ├── index.css
 ├── index.html
 ├── index.tsx
+├── metadata.json
 ├── package.json
 ├── package-lock.json
+├── portfolio-preview.jpg
+├── tailwind.input.css
+├── tsconfig.json
 ├── types.ts
 ├── vite.config.ts
 └── README.md
